@@ -1,0 +1,4 @@
+langchain
+langgraph
+Ollama
+langchain-community
